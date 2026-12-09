@@ -24,6 +24,10 @@ Includes browser-based tools and lightweight utilities.
 
 - AquaKeyTest  
   https://www.aquatuning.com/aquakeytest
+- **Device Tool Shed Keyboard Test**  
+  See which key presses register on a live keyboard layout.  
+  https://devicetoolshed.com/keyboard-test/
+
 
 ---
 
